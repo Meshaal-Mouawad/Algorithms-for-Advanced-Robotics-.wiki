@@ -58,7 +58,7 @@ Inspection Robot System
 3. Embedded System
 * Intel NUC
 
-[Publish]
+## [Publish]
 A  Hybrid  Navigation  and  Image  Processing  Model  with  Dynamic Mobile  Manipulation. 
 
 Abstract— A  mobile  manipulator  is  widely  used  for  manyscenarios such as warehouse management, and disaster rescuemissions.  The  autonomy  of  robots  operating  in  an  unknownenvironment  is  critical.  In  this  paper,  a  dynamic  mobile  ma-nipulation  robot  platform  based  on  the  Pioneer  3-AT  robot,equipped  with  one  6-DOF  manipulator  and  multiple  sensorsis  designed  and  tested.  This  autonomous  mobile  manipulatorrobot platform functions with mapping, path-planning, obstacleavoidance,  image  processing,  color-based  object  detecting  andmanipulation  algorithms  running  in  the  Matlab-ROS  environ-ment.  In  addition,  Arduino-based  devices  are  used  to  enablemanipulation control and other future add-on devices. The plat-form  is  operating  in  an  unknown  dynamic  environment  usinga  local  path  planning  algorithm  for  map  exploration,  color-based  object  detection,  and  manipulation  tasks.  The  projectaims to build a platform that is universally suitable for varioustask situations, as well as easy and efficient to modify and testalgorithms  with  the  advantage  of  data  processing  capabilityprovided  by  Matlab.  The  modification  for  integrating  Pioneer3-AT  robot  and  Trossen  Widow  X  robotics  arm  is  introducedon  both  hardware  and  software  levels.
