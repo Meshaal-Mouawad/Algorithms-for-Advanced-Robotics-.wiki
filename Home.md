@@ -1,7 +1,7 @@
 Welcome to the Algorithms-for-Advanced-Robotics- wiki!
 Most of the information here are sources from Dr. Luo lectures 
-Intelligent Robots
 
+# Intelligent Robots consist of:
 * Sensor Configuration (hardware)
 * Path planning,
 * Navigation,
