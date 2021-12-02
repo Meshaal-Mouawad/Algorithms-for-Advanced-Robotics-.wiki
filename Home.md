@@ -33,10 +33,12 @@ Manipulators
 * Take advantage of two or more algorithms, or models…
 
 # How to find research topics?
-Dynamic Mobile Manipulation
 find a real problem ...
 
-[Problem]
+## [Problem]
+
+![](https://scontent-hou1-1.xx.fbcdn.net/v/t1.6435-9/116107138_3156538307735289_5722845639577561145_n.jpg?_nc_cat=103&ccb=1-5&_nc_sid=8bfeb9&_nc_ohc=IkMRx9PZI8AAX8_HO3W&_nc_ht=scontent-hou1-1.xx&oh=41ca7ea5b7988d0339795145ea71720e&oe=61CDA057)
+
 Concorde Air France Flight 4590 fire on runway The fallen part from previous taking off aircraft
 that cause the disaster.
 
