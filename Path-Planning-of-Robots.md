@@ -1,0 +1,6 @@
+# Path Planning of Robots
+* Path planning (motion planning) of mobile robots aims to generate an optimal path from a starting position to a destination within its environment including static and dynamic environments.
+
+*Depending on its nature, it is classified into offline and online planning:*
+ * Offline path planning: determines the trajectories when the obstacles are stationary.
+ * Online path planning: deals with an environment accommodating dynamic obstacles.
