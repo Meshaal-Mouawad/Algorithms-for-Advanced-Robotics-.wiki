@@ -4,3 +4,9 @@
 *Depending on its nature, it is classified into offline and online planning:*
  * Offline path planning: determines the trajectories when the obstacles are stationary.
  * Online path planning: deals with an environment accommodating dynamic obstacles.
+
+# Path planning algorithms
+Path planning algorithms are usually divided according to the methodologies used to generate the geometric path, namely:
+* roadmap techniques
+* cell decomposition algorithms
+* artificial potential methods.
