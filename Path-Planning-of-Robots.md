@@ -10,3 +10,9 @@ Path planning algorithms are usually divided according to the methodologies used
 * roadmap techniques
 * cell decomposition algorithms
 * artificial potential methods.
+
+# trajectory planning algorithms
+The algorithms for trajectory planning are usually named by the function that is optimized, namely:
+* minimum time
+* minimum energy
+* minimum jerk.
